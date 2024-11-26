@@ -35,7 +35,7 @@
 **Need:** Optimize inventory by focusing on popular products.  
 **Data Operations:**
 - **Query:** Summarize and rank products based on sales performance.
-
+---
 # 2. Customer and Order Management
 
 ## Get All Orders Made by a Specific Customer
@@ -59,7 +59,7 @@
 **Data Operations:**
 - **Insert:** Record payments for orders.
 - **Query:** Retrieve payment details for a specific order.
-
+---
 # 3. Employee Performance and Insights
 
 ## Total Sales Amount for a Specific Employee
@@ -73,7 +73,7 @@
 **Data Operations:**
 - **Insert:** Record the payment method for each order.
 - **Query:** Count orders by payment method.
-
+---
 # 4. Sales Analysis and Trends
 
 ## Average Order Value
@@ -86,7 +86,7 @@
 **Data Operations:**
 - **Insert:** Add new orders as they are placed.
 - **Query:** Retrieve the latest orders.
-
+---
 # Overall Need for Collecting, Managing, and Using Data
 ### Insert:
 Necessary to record new products, orders, payments, inventory levels, and employee activities. Without it, the system can't capture new business transactions.
