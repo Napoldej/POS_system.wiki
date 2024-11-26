@@ -1,4 +1,4 @@
-# Product and Inventory Management
+# 1. Product and Inventory Management
 
 ## Retrieve All Products in Stock
 **Need:** Ensure product availability for sales.  
@@ -36,7 +36,7 @@
 **Data Operations:**
 - **Query:** Summarize and rank products based on sales performance.
 
-# Customer and Order Management
+# 2. Customer and Order Management
 
 ## Get All Orders Made by a Specific Customer
 **Need:** Facilitate customer service, such as refunds or order history requests.  
@@ -60,7 +60,7 @@
 - **Insert:** Record payments for orders.
 - **Query:** Retrieve payment details for a specific order.
 
-# Employee Performance and Insights
+# 3. Employee Performance and Insights
 
 ## Total Sales Amount for a Specific Employee
 **Need:** Assess employee performance and reward top performers.  
@@ -74,7 +74,7 @@
 - **Insert:** Record the payment method for each order.
 - **Query:** Count orders by payment method.
 
-# Sales Analysis and Trends
+# 4. Sales Analysis and Trends
 
 ## Average Order Value
 **Need:** Measure business performance and customer spending patterns.  
